@@ -70,6 +70,9 @@ I create premium custom FiveM resources and UI designs! Check out my latest work
   <a href="https://www.instagram.com/ig_._.maddy/" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="instagram"/>
   </a>
+  <a href="https://maddy.is-a.dev/" target="_blank">
+    <img src="https://img.shields.io/badge/maddy.is-a.dev-0ea5e9?style=for-the-badge&logo=google-chrome&logoColor=white" alt="website"/>
+  </a>
   <a href="https://discord.gg/Jt5KfxC4tM" target="_blank">
     <img src="https://img.shields.io/badge/Discord%20Server-7289DA?style=for-the-badge&logo=discord&logoColor=white" alt="discord"/>
   </a>
